@@ -1,0 +1,11 @@
+--- a/vm_tools/notificationd/BUILD.gn
++++ b/vm_tools/notificationd/BUILD.gn
+@@ -54,4 +54,8 @@
+       ]
+     }
+   }
++
++  group("all") {
++    deps = [ ":notificationd" ]
++  }
+ }

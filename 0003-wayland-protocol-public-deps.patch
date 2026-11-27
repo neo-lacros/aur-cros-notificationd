@@ -1,0 +1,19 @@
+--- a/vm_tools/sommelier/wayland_protocol.gni
++++ b/vm_tools/sommelier/wayland_protocol.gni
+@@ -51,13 +51,13 @@
+     if (defined(invoker.configs)) {
+       configs += invoker.configs
+     }
+-    deps = generator_actions
++    public_deps = generator_actions
+     sources = []
+-    foreach(t, deps) {
++    foreach(t, generator_actions) {
+       sources += get_target_outputs(t)
+     }
+     if (defined(invoker.deps)) {
+-      deps += invoker.deps
++      deps = invoker.deps
+     }
+   }
+ }
